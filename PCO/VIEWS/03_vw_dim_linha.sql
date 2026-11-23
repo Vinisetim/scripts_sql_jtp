@@ -28,4 +28,3 @@ GROUP BY
     V.viagens_cod_atendimento,
     V.viagens_linha
 
-

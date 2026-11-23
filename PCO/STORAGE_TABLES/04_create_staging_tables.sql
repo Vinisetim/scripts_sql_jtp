@@ -7,8 +7,9 @@ CREATE TABLE stg.stg_base_km(
     operacao VARCHAR(50)
 );
 
-
-CREATE TABLE stg.stg_cittati_viagens(
+drop table if exists stg.stg_cittati_viagens_teste;
+CREATE TABLE stg.stg_cittati_viagens_teste(
+    nome_origem VARCHAR(50),
     garagem VARCHAR(50),
     viagens_linha VARCHAR(50),
     viagens_cod_atendimento BIGINT,
