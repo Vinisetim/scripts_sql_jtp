@@ -1,0 +1,30 @@
+# VS Code / IDEs
+.vscode/
+.idea/
+
+# Python
+__pycache__/
+*.py[codz]
+*$py.class
+*.so
+.Python
+build/
+dist/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+
+# Ambientes virtuais e segredos locais
+.venv/
+venv/
+env/
+.env
+.env.*
+local.settings.json
+
+# Logs e temporários
+*.log
+.DS_Store
+Thumbs.db
